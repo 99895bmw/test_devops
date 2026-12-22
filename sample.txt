@@ -1,3 +1,4 @@
 sample text
 this is the new added line
 added line after restoration
+added this line from feature1 branch
